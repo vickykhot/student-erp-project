@@ -1,6 +1,8 @@
 # Student ERP Frontend
 
-A modern Student ERP system built using React and Tailwind CSS.
+## Description
+
+This project is a frontend implementation of an ERP system where faculty can manage student data efficiently.
 
 ## Features
 - Dashboard with analytics
@@ -30,4 +32,4 @@ A modern Student ERP system built using React and Tailwind CSS.
 - Advanced analytics
 
 ## Made by
-Vyankatesh Khot
+- Vyankatesh Khot
