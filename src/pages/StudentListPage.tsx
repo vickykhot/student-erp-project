@@ -14,13 +14,11 @@ export default function StudentListPage({ students, onDelete }: Props) {
   const [filterBranch, setFilterBranch] = useState("All");
   const [sortBy, setSortBy] = useState("none");
 
-  // ⭐ NEW: Advanced filters
   const [minMarks, setMinMarks] = useState("");
   const [minAttendance, setMinAttendance] = useState("");
 
   const branches = ["All", ...Array.from(new Set(students.map((s) => s.branch)))];
 
-  // 🔍 FILTER + SEARCH + ADVANCED FILTER
   let filtered = students.filter((s) => {
     const matchSearch =
       s.name.toLowerCase().includes(search.toLowerCase()) ||

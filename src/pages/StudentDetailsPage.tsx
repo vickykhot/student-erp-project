@@ -61,7 +61,7 @@ export default function StudentDetailsPage({ student, onDelete }: StudentDetails
 
 
       <div className="bg-gradient-to-r from-blue-600 to-indigo-700 rounded-2xl p-6 mb-5 flex items-center gap-5">
-        {/* Avatar */}
+        
         <div className="w-20 h-20 rounded-2xl bg-white/20 flex items-center justify-center">
           <span className="text-3xl font-bold text-white">
             {studentData.name.split(" ").map((n) => n[0]).join("").slice(0, 2)}
@@ -104,7 +104,7 @@ export default function StudentDetailsPage({ student, onDelete }: StudentDetails
 
      
       <div className="grid md:grid-cols-3 gap-5 mb-5">
-        {/* Attendance */}
+      
         <div className="bg-white p-5 rounded-xl shadow">
           <p className="text-sm text-gray-500 mb-2">Attendance</p>
           <h2 className="text-3xl font-bold">{studentData.attendance}%</h2>

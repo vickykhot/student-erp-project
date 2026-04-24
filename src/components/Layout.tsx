@@ -52,7 +52,7 @@ export default function Layout({ children }: LayoutProps) {
           sidebarOpen ? "w-60" : "w-16"
         } bg-gradient-to-b from-blue-900 to-indigo-900 text-white flex flex-col transition-all duration-300 flex-shrink-0`}
       >
-        {/* Logo area */}
+        
         <div className="flex items-center gap-3 px-4 py-5 border-b border-blue-700">
           <div className="flex-shrink-0 w-8 h-8 bg-white bg-opacity-20 rounded-lg flex items-center justify-center">
             <svg className="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
@@ -68,7 +68,6 @@ export default function Layout({ children }: LayoutProps) {
           )}
         </div>
 
-        {/* Nav links */}
         <nav className="flex-1 py-4 px-2 space-y-1">
           {navItems.map((item) => {
             const isActive = location.pathname === item.path;
@@ -89,7 +88,6 @@ export default function Layout({ children }: LayoutProps) {
           })}
         </nav>
 
-        {/* Logout button */}
         <div className="px-2 py-4 border-t border-blue-700">
           <button
             onClick={handleLogout}

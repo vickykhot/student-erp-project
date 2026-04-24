@@ -71,7 +71,7 @@ export default function AddStudentPage({ students, onAdd }: AddStudentProps) {
     onAdd(newStudent);
     setSuccessMsg(`Student "${newStudent.name}" has been added successfully!`);
 
-    // Reset form
+   
     setName("");
     setRollNo("");
     setBranch("");

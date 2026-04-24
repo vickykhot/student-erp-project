@@ -49,7 +49,7 @@ export default function DashboardPage({ students }: DashboardProps) {
       attendance: s.attendance,
     }));
 
-  // Branch distribution
+ 
   const branchMap: Record<string, number> = {};
   students.forEach((s) => {
     branchMap[s.branch] = (branchMap[s.branch] || 0) + 1;
@@ -100,7 +100,7 @@ export default function DashboardPage({ students }: DashboardProps) {
       </div>
 
       <div className="grid md:grid-cols-2 gap-5 mb-6">
-        {/* Branch */}
+
         <div className="bg-white p-5 rounded-xl shadow">
           <h2 className="font-semibold mb-4">Branch Distribution</h2>
 
